@@ -1,0 +1,61 @@
+ Algorithm for Budget Tracker by RoboFaith
+ 
+Step 1: Display menu
+
+ Start
+  Welcome to your budget Tracker
+  Display main functions of the budget Tracker as:
+  1 = Add income
+  2 = Add expense
+  3 = List transactions 
+  4 = Show summary
+  0 = Exist menu
+
+Step 2: User selects preferred menu option
+
+ Select or enter your preferred option amongst the options 1,2,3,4,0 base on the operation you want to implement
+ check if option selected falls within options in the menu
+   if the option entered doesn't fall within the options in the menu:
+   display error message and display menu again
+    else proceed to the next step
+
+Step 3: Perform preferred meenu option
+
+  If user selects 1 (Add income) 
+    Request for user to Input addional income and transaction details (Category of additional income)
+    Record the additional income transaction
+    display message confirming that additional income transaction has been recorded
+    display menu again
+
+  if user selects 2 (Add expense) 
+    Request for user to Input expense and transaction details (Category of expense)
+    Record the expense transaction
+    display message confirming that expense transaction has been recorded
+    display menu again
+
+  if user selects 3 (List transactions)
+    Check if any transactions has been recorded 
+    if no transaction has been recorded, display no transaction recorded yet 
+    else, display all transactions recorded
+    display menu again
+
+  if user selects 4 (show summary)
+    Compute all additional income (Addition) = Total income
+    Compute all expenses (Addition) = Total expense
+    Compute overall balance from Total income and Total expense
+    Dispaly summary, Total income, Total expense, Balance
+    display menu again
+
+  if user selects 0 (Exit menu)
+    Display " Thank you for using Budget Tracker by RoboFaith", "Goodbye" .
+     
+step 4: Repeating the program
+   Continue repeating the process untill the user selects 0.
+
+step 5: End
+   the program ends when the user enters 0.
+   
+ 
+
+
+
