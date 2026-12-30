@@ -3,7 +3,7 @@
 Step 1: Display menu
 
  Start
-  Welcome to your budget Tracker
+  Welcome to your Budget Tracker
   Display main functions of the budget Tracker as:
   1 = Add income
   2 = Add expense
@@ -22,9 +22,9 @@ Step 2: User selects preferred menu option
 Step 3: Perform preferred menu option
 
   If user selects 1 (Add income) 
-    Request for user to Input addional income and transaction details (Category of additional income)
+    Request for user to Input additional income and transaction details (Category of additional income)
     Check whether the income amount is a positive number
-    If the amount is invalid, display an error message and ask the user to enter a valid amount
+    If the amount is invalid, display an error message and ask the user to enter a valid amount, the program keeps asking for a valid amount until the user enters one.
     else
     Record the additional income transaction
     display message confirming that additional income transaction has been recorded
@@ -33,7 +33,7 @@ Step 3: Perform preferred menu option
   if user selects 2 (Add expense) 
     Request for user to Input expense and transaction details (Category of expense)
     Check whether the expense amount is a positive number
-    If the amount is invalid, display an error message and ask the user to enter a valid amount
+    If the amount is invalid, display an error message and ask the user to enter a valid amount, the program keeps asking for a valid amount until the user enters one.
     else
     Record the expense transaction
     display message confirming that expense transaction has been recorded
