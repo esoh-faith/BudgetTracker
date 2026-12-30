@@ -34,3 +34,5 @@ while True:
   elif input_choice == 0:
     print("Exiting your Budget Tracker by RoboFaith. Goodbye!") #displays a message if the user selects
     break #exits the program if the user selects option 0
+
+  #Your Budget Tracker by RoboFaith continues in the next file (assignment3.py)
