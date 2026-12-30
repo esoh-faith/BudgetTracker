@@ -9,26 +9,32 @@ Step 1: Display menu
   2 = Add expense
   3 = List transactions 
   4 = Show summary
-  0 = Exist menu
+  0 = Exist 
 
 Step 2: User selects preferred menu option
 
  Select or enter your preferred option amongst the options 1,2,3,4,0 base on the operation you want to implement
- check if option selected falls within options in the menu
-   if the option entered doesn't fall within the options in the menu:
+   Check whether the entered option is a valid number and matches one of the available menu options
+   if the option entered doesn't fall within the options, or is not a valid number in the menu:
    display error message and display menu again
-    else proceed to the next step
+   else proceed to the next step
 
 Step 3: Perform preferred meenu option
 
   If user selects 1 (Add income) 
     Request for user to Input addional income and transaction details (Category of additional income)
+    Check whether the income amount is a positive number
+    If the amount is invalid, display an error message and ask the user to enter a valid amount
+    else
     Record the additional income transaction
     display message confirming that additional income transaction has been recorded
     display menu again
-
+   
   if user selects 2 (Add expense) 
     Request for user to Input expense and transaction details (Category of expense)
+    Check whether the expense amount is a positive number
+    If the amount is invalid, display an error message and ask the user to enter a valid amount
+    else
     Record the expense transaction
     display message confirming that expense transaction has been recorded
     display menu again
@@ -42,19 +48,19 @@ Step 3: Perform preferred meenu option
   if user selects 4 (show summary)
     Compute all additional income (Addition) = Total income
     Compute all expenses (Addition) = Total expense
-    Compute overall balance from Total income and Total expense
+    Compute overall balance from Total income and Total expense (Subtraction)
     Dispaly summary, Total income, Total expense, Balance
     display menu again
 
-  if user selects 0 (Exit menu)
+  if user selects 0 (Exit)
     Display " Thank you for using Budget Tracker by RoboFaith", "Goodbye" .
      
 step 4: Repeating the program
-   Continue repeating the process untill the user selects 0.
+   Continue repeating the process until the user selects 0.
 
 step 5: End
    the program ends when the user enters 0.
-   
+
  
 
 
