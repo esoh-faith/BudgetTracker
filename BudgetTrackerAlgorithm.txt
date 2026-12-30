@@ -9,7 +9,7 @@ Step 1: Display menu
   2 = Add expense
   3 = List transactions 
   4 = Show summary
-  0 = Exist 
+  0 = Exit 
 
 Step 2: User selects preferred menu option
 
@@ -19,7 +19,7 @@ Step 2: User selects preferred menu option
    display error message and display menu again
    else proceed to the next step
 
-Step 3: Perform preferred meenu option
+Step 3: Perform preferred menu option
 
   If user selects 1 (Add income) 
     Request for user to Input addional income and transaction details (Category of additional income)
@@ -46,10 +46,10 @@ Step 3: Perform preferred meenu option
     display menu again
 
   if user selects 4 (show summary)
-    Compute all additional income (Addition) = Total income
-    Compute all expenses (Addition) = Total expense
-    Compute overall balance from Total income and Total expense (Subtraction)
-    Dispaly summary, Total income, Total expense, Balance
+    Calculate all additional income by adding them = Total income
+    Calculate all expenses by adding them = Total expense
+    Calculate overall balance from Total income and Total expense by subtracting them
+    Display summary, Total income, Total expense, Balance
     display menu again
 
   if user selects 0 (Exit)
